@@ -1,6 +1,10 @@
 # ML_HW9
-打開 https://github.com/May940713/ML_HW9
-點上方的 Settings（齒輪圖示）。
-點左邊選單的 Pages。
-最上面會寫 「Your site is live at https://may940713.github.io/ML_HW9/」，點 Visit site。
-這會開到倉庫的首頁。在網址後面加上 showcase/ 才會看到展示網頁。
+1.打開 https://github.com/May940713/ML_HW9
+
+2.點上方的 Settings（齒輪圖示）。
+
+3.點左邊選單的 Pages。
+
+4.最上面會寫 「Your site is live at https://may940713.github.io/ML_HW9/」，點 Visit site。
+
+5.這會開到倉庫的首頁。在網址後面加上 showcase/ 才會看到展示網頁。
